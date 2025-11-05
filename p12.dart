@@ -1,0 +1,1 @@
+// What is the size of the char data type in Dart?

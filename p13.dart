@@ -1,0 +1,1 @@
+//  Can you assign a float value to a double variable without explicit casting?
